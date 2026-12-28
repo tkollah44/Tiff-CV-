@@ -1,51 +1,92 @@
 # Tiffany M. Kollah, BSPH 👩🏾‍🎓📊
 
-Clinical & Social Research Specialist with experience in study coordination, participant recruitment, regulatory compliance, data management, statistical analysis, and healthcare research.
+**Public Health Research | Data Analysis | Clinical Research**
+
+Chapel Hill, NC · [tkollah@med.unc.edu](mailto:tkollah@med.unc.edu) · (984) 398-0062 · [LinkedIn](https://www.linkedin.com/in/tiffany-kollah)
 
 ## About Me
 
-I am a research professional dedicated to advancing evidence-based healthcare through high-quality clinical and social research. My experience includes coordinating research studies, managing research data, ensuring regulatory compliance, and collaborating with multidisciplinary teams to achieve successful project outcomes.
+Public health and clinical research professional with experience coordinating longitudinal Alzheimer's disease studies, supporting neuroimaging and clinical research operations, and maintaining high-quality research data. Background in biostatistics and graduate-level applied statistics, with practical skills in SAS, R, SQL, REDCap, and OnCore. Combines analytical problem-solving, regulatory documentation, study-team coordination, and participant-centered communication with experience in coaching and mentoring.
 
-## Areas of Expertise
+## Core Competencies
 
-- Clinical Research Coordination
-- Social & Behavioral Research
-- Participant Recruitment & Retention
-- Data Collection, Cleaning, Management & Analysis
-- Regulatory Compliance (GCP, HIPAA, IRB Requirements)
-- Research Administration
-- Project Coordination & Management
-- Stakeholder Communication
-- Laboratory Specimen Coordination & Management
-- SAS Programming
-- R & RStudio Programming
-- Biostatistics & Public Health
+- Research Data Management
+- Statistical Programming
+- Public Health Analysis
+- Clinical Research Operations
+- Regulatory Records
+- Program Evaluation
+- Cross-functional Collaboration
+- Data Quality
+- Training and Mentorship
 
-## Repository Contents
+## Professional Experience
 
-- Professional Curriculum Vitae (CV)
-- LaTeX Source Files
-- PDF Version of CV
-- Supporting Professional Documents
-  - Professional Reference Lists
-  - Research Projects
-  - Additional Portfolio Materials
+### Social/Clinical Research Specialist (Journey)
+**University of North Carolina at Chapel Hill — Department of Neurology, Neurosciences Clinical Trials Unit**
+*January 2023 – Present*
 
-## Education & Professional Development
+- Coordinate UNC Alzheimer's Disease Research Center (ADRC) site operations and cross-institutional communication with the Duke/UNC study team.
+- Manage participant recruitment, screening, enrollment, retention, informed consent, and longitudinal follow-up visit coordination.
+- Coordinate protocol-specified cognitive assessments, MRI, amyloid PET, lumbar puncture, blood collection, and specimen workflows with qualified personnel.
+- Maintain data in REDCap and OnCore; review NACC UDSv4 records, support data validation, and prepare multidisciplinary clinical consensus case materials.
+- Develop site-specific SOPs and maintain regulatory documentation, consent tracking, protocol deviation records, and personnel training records under PI oversight.
+- Train and mentor research assistants and collaborate with clinicians, investigators, and coordinating-center staff to support research quality and participant safety.
 
-Please refer to my curriculum vitae for a detailed overview of my educational background, certifications, professional experience, research activities, and accomplishments.
+### Part-Time Public Health Consultant
+**CoachR — Remote**
+*May 2025 – Present*
 
-## Professional Goals
+- Provide public health and biostatistics subject-matter expertise and analyze data to support evidence-based recommendations.
+- Assist with program design, evaluation, and health-related intervention strategies.
 
-My professional goal is to advance healthcare and public health research through evidence-based methodologies, statistical analysis, and inclusive clinical research practices. I am committed to strengthening my expertise in clinical research, biostatistics, data management, and research leadership while contributing to studies that improve patient outcomes and address health disparities.
+### Research Specialist III
+**University of Pittsburgh — Renal-Electrolyte Division**
+*June 2020 – June 2021*
 
-### Long-Term Interests
+- Recruited participants, conducted interviews and medical-record abstraction, and supported specimen collection and data management.
+- Managed data in REDCap, Microsoft Access, and the UCSUR Dashboard.
+- Developed patient-friendly kidney disease education materials.
 
-- Advancing diversity and representation in clinical research
-- Applying data science and statistics to healthcare challenges
-- Supporting evidence-based decision-making in public health
-- Contributing to research that improves mental health outcomes
-- Pursuing leadership opportunities in research and healthcare innovation
+### Research Associate
+**Western Psychiatric Institute and Clinic**
+*September 2017 – April 2020*
+
+- Supported Alzheimer's disease neuroimaging research, coordinated MRI and PET visits, and supported participant retention.
+- Managed and analyzed research data using SPSS, Excel, and Microsoft Access.
+
+## Education
+
+- **Graduate Study, Applied Statistics (Public Health)** — NC State University, Graduate School of Statistics, Raleigh, NC *(August 2025 – Present)*
+- **Master of Science in Biostatistics (Public Health)** — LSU Health Sciences Center, School of Public Health, New Orleans, LA *(August 2021 – September 2022)*
+- **Bachelor of Science in Public Health** — Slippery Rock University of Pennsylvania *(August 2014 – May 2017)*
+
+## Technical Skills
+
+- **Statistical analysis and programming:** SAS, R/RStudio, SQL, SPSS, Stata, MATLAB
+- **Research platforms and data management:** REDCap, OnCore, NACC UDSv4, Duke Box, Microsoft Access, UCSUR Dashboard, Microsoft Excel
+- **Programming, reporting, and documentation:** Git, Xcode, LaTeX, Quarto
+- **Research methods:** Longitudinal cohort studies, data validation, participant interviews, chart abstraction, informed consent, neuroimaging coordination, biospecimen workflows
+- **Professional and transferable skills:** Program evaluation, project coordination, written communication, training, mentoring, teamwork, adaptive instruction
+
+## Selected Projects
+
+- **Healthcare Data SQL Practice:** Completed healthcare-data exercises involving filtering, joins, and query optimization.
+- **ST 513 Applied Statistics Mini Project 2:** Completed a graduate-level applied statistics and data-management project.
+- **Kidney Disease Education Pamphlet:** Designed an accessible patient education resource to support kidney disease awareness.
+- **Neuroimaging Workflow Optimization:** Supported subject tracking, scan scheduling, and research data handling.
+
+## Additional Experience and Leadership
+
+### Tennis Instructor
+**USTA Coaching — TryPlay Program, Raleigh-Durham-Chapel Hill Area**
+*September 2026 – Present*
+
+- Lead beginner tennis sessions emphasizing foundational technique, movement, scoring, doubles strategy, and gameplay.
+- Adapt instruction to participants' skill levels and create an inclusive, encouraging learning environment.
+- Demonstrate group facilitation, clear communication, coaching, and motivational leadership.
+
+**Interests:** Tennis, hiking, yoga, and meditation.
 
 ## Honors & Recognition
 
@@ -60,10 +101,10 @@ My professional goal is to advance healthcare and public health research through
 
 ### CITI Program
 
-- [Good Clinical Practice (GCP)](https://www.citiprogram.org/verify/?w66c3c93c-24e7-4122-bd1c-2d390abcf52e-73582342)
-- [Good Laboratory Practice (GLP)](https://www.citiprogram.org/verify/?w50b18c39-bcb2-4bb1-b42a-8e2404f8d791-55021473)
+- [Biomedical Research (Group 1)](https://www.citiprogram.org/verify/?w0316de00-a72b-41a6-b2b7-e7202e2efb61-73418942) *(February 2026 – February 2029)*
+- [Good Clinical Practice (GCP), Investigational Drugs, Biologics and Devices](https://www.citiprogram.org/verify/?w66c3c93c-24e7-4122-bd1c-2d390abcf52e-73582342) *(April 2026 – April 2029)*
+- [Good Laboratory Practice (GLP)](https://www.citiprogram.org/verify/?w50b18c39-bcb2-4bb1-b42a-8e2404f8d791-55021473) *(May 2026 – May 2029)*
 - [Social & Behavioral Responsible Conduct of Research](https://www.citiprogram.org/verify/?w876b1ae2-5d6d-4c8c-be15-3de546a46725-55021486)
-- [Biomedical Research (Group 1)](https://www.citiprogram.org/verify/?w0316de00-a72b-41a6-b2b7-e7202e2efb61-73418942)
 - [Human Subjects Research - Core Refresher](https://www.citiprogram.org/verify/?w02c6eaa1-d4db-47e9-b369-d49ef3d73dbd-54151830)
 - [Social & Behavioral Research (Group 2)](https://www.citiprogram.org/verify/?w1b25a2a0-0bea-48fc-8125-ae4846652dd2-54151828)
 - [Research Study Design (RSD)](https://www.citiprogram.org/verify/?wef0ef2c4-c5a3-4374-998c-4acd8da965d0-54256747)
@@ -74,6 +115,10 @@ My professional goal is to advance healthcare and public health research through
 - HIPAA Training
 - NIH Protecting Human Research Participants
 - [Statistical Inference (Coursera)](https://coursera.org/share/87b194d5aebae3ec72a4cfdcbaabcf96)
+- Database Foundations — LinkedIn *(March 2023)*
+- R Programming — Coursera *(May 2020)*
+- SQL for Data Science — Coursera *(April 2020)*
+- SPSS Statistics Essential Training — LinkedIn *(March 2019)*
 
 ## Connect With Me
 
